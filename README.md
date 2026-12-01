@@ -138,5 +138,3 @@ Never commit API keys, passwords or secret credentials to GitHub.
 - **Database:** PostgreSQL with pgvector
 
 
-
-LinkedIn: https://www.linkedin.com/in/rohithreddy-k/
